@@ -1,0 +1,92 @@
+{
+  "roseira": {
+    "autor": "Jason Grant",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/283855238"
+  },
+  "hortensia": {
+    "autor": "Claude Kolwelter",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/437662003"
+  },
+  "azaleia": {
+    "autor": "Michal Honskus",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/586105157"
+  },
+  "camelia": {
+    "autor": "Kieran Roy Powell",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/359761553"
+  },
+  "lavanda": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/477355305"
+  },
+  "manaca": {
+    "autor": "Jhonatan Matheus",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/459123174"
+  },
+  "buxinho": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/490418923"
+  },
+  "agapanto": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/610853931"
+  },
+  "moreia": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/665063067"
+  },
+  "estrelicia": {
+    "autor": "",
+    "licenca": "CC0",
+    "origem": "https://www.inaturalist.org/photos/387549553"
+  },
+  "jasmim": {
+    "autor": "Felix Collins",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/602957407"
+  },
+  "amor-perfeito": {
+    "autor": "",
+    "licenca": "CC0",
+    "origem": "https://www.inaturalist.org/photos/570369523"
+  },
+  "fenix": {
+    "autor": "",
+    "licenca": "CC0",
+    "origem": "https://www.inaturalist.org/photos/526617960"
+  },
+  "costela-de-adao": {
+    "autor": "",
+    "licenca": "Unsplash License",
+    "origem": "https://images.unsplash.com/photo-1545241047-6083a3684587"
+  },
+  "espada": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/482014710"
+  },
+  "lirio-da-paz": {
+    "autor": "zebedeugalinha",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/776747889"
+  },
+  "suculenta": {
+    "autor": "",
+    "licenca": "CC0",
+    "origem": "https://www.inaturalist.org/photos/133224520"
+  },
+  "orquidea": {
+    "autor": "Ooi Qie",
+    "licenca": "CC BY 4.0",
+    "origem": "https://www.inaturalist.org/photos/618719789"
+  }
+}
