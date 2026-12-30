@@ -24,6 +24,7 @@
   },
   "include": [
     "src",
+    "flores-do-brasil",
     "vite.config.ts"
   ]
 }

@@ -11,7 +11,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/overpass": "^6.0.1"
+    "@fontsource-variable/albert-sans": "^6.0.0",
+    "@fontsource-variable/overpass": "^6.0.1",
+    "@fontsource-variable/playwrite-br": "^6.0.0",
+    "@fontsource/caprasimo": "^6.0.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

@@ -8,5 +8,6 @@ export default defineConfig({
   base: './',
   publicDir: 'publico',
   plugins: [{ name: 'rncweb-endereco', transformIndexHtml: (html) => html.replaceAll('{{site}}', site) }],
-  build: { target: 'es2022' },
+  // o site principal continua na raiz. Cada loja nova ganha a própria pasta e o próprio endereço
+  build: { target: 'es2022', rollupOptions: { input: { principal: 'index.html', 'flores-do-brasil': 'flores-do-brasil/index.html' } } },
 })

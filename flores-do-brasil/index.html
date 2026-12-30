@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#ffb01f" />
+    <title>Flores do Brasil: orquidário e floricultura em Sinop</title>
+    <meta name="description" content="Prévia de site: orquídeas, buquês com recado, viveiro e paisagismo no centro de Sinop MT." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Prévia do site da Flores do Brasil" />
+    <meta property="og:description" content="Entre na orquídea, gire a flor com o dedo e veja quem floresce neste mês. Criado pela RNCWEB para a loja conhecer." />
+    <meta property="og:url" content="{{site}}/flores-do-brasil" />
+    <meta property="og:image" content="{{site}}/cartao-flores-do-brasil.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23ffb01f'/%3E%3Cg fill='%23c2167f'%3E%3Cellipse cx='16' cy='8.500' rx='3.200' ry='5.500'/%3E%3Cellipse cx='8.500' cy='14' rx='6' ry='4'/%3E%3Cellipse cx='23.500' cy='14' rx='6' ry='4'/%3E%3Cpath d='M10 19c2-4 10-4 12 0 1 5-2 8-6 8s-7-3-6-8Z'/%3E%3C/g%3E%3Ccircle cx='16' cy='17.500' r='2.200' fill='%23fff'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./estilos.css" />
+    <script type="module" src="./principal.ts"></script>
+  </head>
+  <body>
+    <a class="pular" href="#orquideas">Pular para as orquídeas</a>
+
+    <section class="mergulho" data-mergulho aria-labelledby="titulo">
+      <div class="mergulho__janela" data-janela>
+        <canvas class="mergulho__cena" data-cena aria-hidden="true"></canvas>
+        <header class="topo">
+          <a class="topo__marca" href="#titulo">Flores do Brasil</a>
+          <nav aria-label="Principal">
+            <a href="#orquideas">Orquídeas</a>
+            <a href="#rega">Rega</a>
+            <a href="#buques">Buquês</a>
+            <a href="#viveiro">Viveiro</a>
+            <a href="#onde">Onde fica</a>
+          </nav>
+          <button type="button" data-abrir-lista>Lista <span data-conta>0</span></button>
+        </header>
+        <div class="mergulho__poster">
+          <h1 id="titulo" tabindex="-1">Flores do&nbsp;Brasil</h1>
+          <img src="./mergulho/flores/violacea.webp" fetchpriority="high" alt="Orquídea Cattleya violacea, rosa com o miolo amarelo" />
+        </div>
+        <div class="mergulho__falas">
+          <div data-fala data-ativa><p>Orquidário, floricultura e viveiro no centro de Sinop. Role para entrar na flor.</p><a class="botao" href="#orquideas">Ver as orquídeas</a></div>
+          <div data-fala><p>Depois do frio, enche a haste inteira de flor.</p><button class="botao" type="button" data-por="nobile-rosa"><span></span></button></div>
+          <div data-fala><p>Tem um bolso na frente. Vai bem na sombra clara.</p><button class="botao" type="button" data-por="paph"><span></span></button></div>
+          <div data-fala><p>A mais fácil de ter em casa. A flor dura meses.</p><button class="botao" type="button" data-por="phal"><span></span></button></div>
+          <div data-fala><p>Brasileira e perfumada. Deixe perto da porta.</p><button class="botao" type="button" data-por="zygo"><span></span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="florada" id="orquideas" aria-labelledby="titulo-florada">
+        <div class="florada__topo">
+          <h2 id="titulo-florada">Quem floresce em <span data-nome-do-mes></span></h2>
+          <p data-abertas aria-live="polite"></p>
+        </div>
+        <label class="florada__regua"><span class="oculto">Mês</span><input type="range" min="1" max="12" step="1" data-mes /><span class="florada__letras" aria-hidden="true"><i>J</i><i>F</i><i>M</i><i>A</i><i>M</i><i>J</i><i>J</i><i>A</i><i>S</i><i>O</i><i>N</i><i>D</i></span></label>
+        <ul class="florada__flores" data-orquidario></ul>
+        <p class="miudo">Arraste a orquídea para mudar o mês. As datas variam com o cultivo, e os preços são de exemplo.</p>
+      </section>
+
+      <section class="rega" id="rega" data-cuidado aria-labelledby="titulo-rega">
+        <img class="rega__foto" data-foto="seca" src="./cenas/seca.webp" width="1700" height="1133" loading="lazy" alt="" />
+        <img class="rega__foto" data-foto="chuva" src="./cenas/chuva.webp" width="1600" height="901" loading="lazy" alt="" />
+        <h2 id="titulo-rega">Quanto regar a orquídea?</h2>
+        <form data-rega>
+          <fieldset><legend>Época em Sinop</legend>
+            <label><input type="radio" name="epoca" value="seca" />Seca</label>
+            <label><input type="radio" name="epoca" value="chuva" />Chuva</label>
+          </fieldset>
+          <fieldset><legend>Onde ela fica</legend>
+            <label><input type="radio" name="canto" value="varanda" checked />Varanda</label>
+            <label><input type="radio" name="canto" value="janela" />Janela</label>
+            <label><input type="radio" name="canto" value="arvore" />Árvore</label>
+          </fieldset>
+        </form>
+        <div class="rega__conselho" aria-live="polite"><strong data-quanto></strong><p data-como></p></div>
+      </section>
+
+      <section class="buques" id="buques" aria-labelledby="titulo-buques">
+        <h2 id="titulo-buques">Buquê com o seu recado</h2>
+        <div class="buques__vitrine">
+          <img data-buque alt="" />
+          <div class="cartao"><p data-recado></p><p data-assina></p></div>
+        </div>
+        <form class="buques__pedido" data-encomenda>
+          <fieldset class="buques__opcoes" data-buques><legend>Escolha as flores</legend></fieldset>
+          <p class="buques__nome" data-nome-do-buque aria-live="polite"></p>
+          <label>Recado do cartão<textarea name="recado" rows="2" maxlength="90" placeholder="Hoje a casa vai cheirar a você"></textarea></label>
+          <label>Quem assina<input name="assina" maxlength="24" autocomplete="name" /></label>
+          <button class="botao" type="submit">Pôr na lista com o cartão</button>
+        </form>
+      </section>
+
+      <section class="viveiro" id="viveiro" aria-labelledby="titulo-viveiro">
+        <img src="./cenas/viveiro.webp" width="1700" height="1133" loading="lazy" alt="" />
+        <div class="viveiro__texto">
+          <h2 id="titulo-viveiro">Do viveiro para o quintal</h2>
+          <p>Diga o que falta aí e a equipe de paisagismo monta o orçamento.</p>
+        </div>
+        <form data-projeto>
+          <fieldset><legend>O que falta</legend>
+            <label><input type="radio" name="falta" value="Sombra no quintal" checked />Sombra</label>
+            <label><input type="radio" name="falta" value="Cerca viva" />Cerca viva</label>
+            <label><input type="radio" name="falta" value="Plantas para dentro de casa" />Verde em casa</label>
+            <label><input type="radio" name="falta" value="Jardim inteiro" />Jardim inteiro</label>
+          </fieldset>
+          <label>Espaço<select name="espaco"><option>Só alguns vasos</option><option>Até 50 m²</option><option>De 50 a 200 m²</option><option>Mais de 200 m²</option></select></label>
+          <label>Bairro<input name="bairro" maxlength="60" placeholder="Jardim Botânico" required /></label>
+          <label>Seu nome<input name="nome" autocomplete="name" maxlength="60" required /></label>
+          <button class="botao" type="submit">Pedir orçamento no WhatsApp</button>
+        </form>
+      </section>
+
+      <section class="onde" id="onde" aria-labelledby="titulo-onde">
+        <img src="./mergulho/flores/violacea.webp" loading="lazy" alt="" />
+        <h2 id="titulo-onde">Avenida das Figueiras, 568</h2>
+        <p>Centro de Sinop, ao lado do Panelão.</p>
+        <p class="onde__acoes"><a class="botao" target="_blank" rel="noopener" data-mapa>Abrir no mapa</a><a target="_blank" rel="noopener" data-zap>Chamar no WhatsApp</a><a target="_blank" rel="noopener" href="https://www.facebook.com/floresdobrasilsinop">Facebook</a></p>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <p><strong>Esta é uma prévia criada pela RNCWEB.</strong> Preços, estoque e fotos são de exemplo, e o site ainda não é o oficial da loja.</p>
+      <details><summary>Créditos das fotos</summary><ul data-creditos></ul></details>
+    </footer>
+
+    <button class="flutua" type="button" data-abrir-lista data-flutua hidden>Ver lista <span data-conta>0</span></button>
+    <dialog class="lista" data-lista aria-labelledby="titulo-lista">
+      <header><h2 id="titulo-lista">Sua lista</h2><button type="button" data-fechar-lista aria-label="Fechar a lista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button></header>
+      <div class="lista__miolo" data-lista-miolo></div>
+      <footer><p>Total de exemplo <strong data-total></strong></p><a class="botao" target="_blank" rel="noopener" data-enviar>Mandar no WhatsApp</a></footer>
+    </dialog>
+    <p class="oculto" role="status" data-voz></p>
+  </body>
+</html>
